@@ -12,7 +12,7 @@ Eiphen brings planner discovery, event briefs, vendor management, and AI-generat
 
 ## My contribution
 
-I'm **Saad Shakeel**, the Full-Stack Software Engineer behind [SaadStack](https://www.saadstack.net). I built the marketplace and event workflows described in my portfolio.
+I'm **Saad Shakeel**, a Full-Stack Software Engineer. [SaadStack](https://www.saadstack.net) is my personal portfolio. I built the marketplace and event workflows described in my portfolio.
 
 - Planner marketplace and discovery.
 - Event briefs and vendor coordination.
